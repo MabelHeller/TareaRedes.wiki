@@ -1,6 +1,4 @@
-    
-
-    YO COMO                     QUIERO PODER                                             PARA ASI
+     YO COMO                     QUIERO PODER                                             PARA ASI
 
     Cliente                     Registrarme                                         Poder iniciar sesión
 
