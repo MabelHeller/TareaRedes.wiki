@@ -1,10 +1,14 @@
-YO COMO                     QUIERO PODER                                             PARA ASI
+    
 
-Cliente                     Registrarme                                         Poder iniciar sesión
+    YO COMO                     QUIERO PODER                                             PARA ASI
 
-Cliente        Ingresar mis credenciales en un inicio de sesión             Tener acceso a la ventana principal
+    Cliente                     Registrarme                                         Poder iniciar sesión
 
-Cliente            Guardar imágenes en el servidor                             Tener las imágenes seguras
+    Cliente        Ingresar mis credenciales en un inicio de sesión             Tener acceso a la ventana principal
 
-Cliente        Descargar imágenes que están guardadas en el servidor         Tener un respaldo de las imágenes
+   Cliente            Guardar imágenes en el servidor                             Tener las imágenes seguras
+
+   Cliente        Descargar imágenes que están guardadas en el servidor         Tener un respaldo de las imágenes
+
+
 
