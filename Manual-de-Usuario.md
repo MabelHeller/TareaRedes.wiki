@@ -25,5 +25,18 @@ Cuando se ejecuta el cliente se debe crear una cuenta, usuario y contraseña, pa
 
 Figura 1.3
 
+Paso 3: Subir una imagen al servidor.
 
+Cuando se autentica se puede subir imágenes con el botón "Seleccionar Imagen", esto abrirá un filechooser para elegir la imagen, luego se oprime el botón "Subir".
+ 
+![Cliente1](https://user-images.githubusercontent.com/37597397/120261526-4aed3380-c255-11eb-8707-fd3481cacbae.PNG)
 
+Figura 1.4
+
+Paso 4: Descargar una imagen al servidor.
+
+Cuando se cuentan con imágenes en el servidor, se pueden descargar nuevamente, para esto se presiona en la tabla del directorio la imagen que desea recuperar, y luego el botón de descargar, esto abrirá un filechooser para elegir la ruta donde se guardará la imagen.
+ 
+![Cliente 3](https://user-images.githubusercontent.com/37597397/120261694-a9b2ad00-c255-11eb-8531-1c7ce2fd98db.PNG)
+
+Figura 1.5
