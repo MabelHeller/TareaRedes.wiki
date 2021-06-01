@@ -1,12 +1,1 @@
-     YO COMO                     QUIERO PODER                                             PARA ASI
-
-    Cliente                     Registrarme                                         Poder iniciar sesión
-
-    Cliente        Ingresar mis credenciales en un inicio de sesión             Tener acceso a la ventana principal
-
-   Cliente            Guardar imágenes en el servidor                             Tener las imágenes seguras
-
-   Cliente        Descargar imágenes que están guardadas en el servidor         Tener un respaldo de las imágenes
-
-
-
+![WhatsApp Image 2021-05-31 at 9 49 28 PM](https://user-images.githubusercontent.com/28734060/120264329-cf8e8080-c25a-11eb-8684-cdf576c9d509.jpeg)
