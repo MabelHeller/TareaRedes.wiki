@@ -5,7 +5,7 @@ Paso 1: Ejecutar el Servidor.
 
 Para empezar, se debe comenzar con ejecutar el servidor para lo cual tenemos que correr la clase llamada Server.java, como lo vemos en la Figura 1.1
 
-https://user-images.githubusercontent.com/37597397/120259826-e1b7f100-c251-11eb-8534-4769305c7f2d.PNG
+![Servidor](https://user-images.githubusercontent.com/37597397/120259826-e1b7f100-c251-11eb-8534-4769305c7f2d.PNG)
 
 Figura 1.1
 
